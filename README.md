@@ -2,17 +2,17 @@
 
 ## Universidad Central del Este (UCE)
 
-### Carrera: Ingeniería en Ciberseguridad
+#### Carrera: Ingeniería en Ciberseguridad
 
-### Asignatura: Programación Básica (C#)
+#### Asignatura: Programación Básica (C#)
 
-### Estudiante: Narelin Vittini
+#### Estudiante: Narelin Vittini
 
-### Maestro: Gamalier Reyes 
+#### Maestro: Gamalier Reyes 
 
-### Práctica: Boletín de Calificaciones
+#### Práctica: Boletín de Calificaciones
 
-## Descripción del proyecto
+### Descripción del proyecto
 
 Este proyecto consiste en desarrollar una aplicación de escritorio en C# utilizando Windows Forms, que permite registrar las calificaciones de un estudiante y conocer su situación académica en diferentes asignaturas.
 
@@ -20,7 +20,7 @@ La aplicación permite introducir el nombre del estudiante, seleccionar su tanda
 
 También toma en cuenta la asistencia mínima requerida para determinar si una asignatura está aprobada, en recuperación o reprobada.
 
-## Asignaturas
+### Asignaturas
 
 ### La aplicación trabaja con las siguientes asignaturas:
 
@@ -68,7 +68,7 @@ Menos de 60 puntos: Reprobada.
 
 Sin cumplir con el 80 % de asistencia: Reprobada por asistencia, independientemente del promedio.
 
-## Herramientas utilizadas
+### Herramientas utilizadas
 
 C#
 
