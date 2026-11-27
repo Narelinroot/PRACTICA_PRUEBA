@@ -34,7 +34,7 @@ Inglés.
 
 Informática.
 
-Funcionalidades
+### Funcionalidades
 
 Registro de los datos del estudiante.
 
