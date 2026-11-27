@@ -79,7 +79,7 @@ Visual Studio Community
 
 ## Prueba
 
-![Captura de Formulario](Screenshot%202026-11-26%20210150.png)
+![Captura de Formulario](Screenshot%202026-11-26%20213333.png)
 
 
 Universidad Central del Este (UCE)
